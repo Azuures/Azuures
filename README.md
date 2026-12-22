@@ -111,7 +111,6 @@ Lista rośnie, bo ciągle się uczę. Dokumentację czytam przed awarią, co pod
 
 ## GitHub Stats
 
-![Statystyki GitHub](https://github-readme-stats.vercel.app/api?username=Azuures&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 ![Seria kontrybucji](https://streak-stats.demolab.com/?user=Azuures&theme=dark&hide_border=false)
 
 ## Kontakt
