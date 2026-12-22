@@ -1,8 +1,6 @@
-# FexCode
+![FexCode - Software Development, Server & Infrastructure, ERP Systems, Linux, Freelancing](assets/header.svg)
 
 **IT Professional · Developer · Freelancer · Szczecin, Poland**
-
-`Software Development` `Server & Infrastructure` `ERP Systems` `Linux` `Freelancing`
 
 ---
 
@@ -20,12 +18,13 @@ Pracuję samodzielnie oraz z klientami, przekształcając złożone wymagania w 
 
 ## W liczbach
 
-| 5+ lat w IT | 30+ technologii | Full-stack | 24/7 infra |
-|:-----------:|:---------------:|:----------:|:----------:|
+![5+ lat w IT, 30+ technologii, full-stack, 24/7 infra](assets/stats.svg)
 
 ---
 
 ## Aktualnie
+
+![Fitnik, Proxmox VE i projekty freelancerskie](assets/aktualnie.svg)
 
 - Rozwijam aplikację mobilną **Fitnik** - React Native, Expo, Supabase
 - Zarządzam infrastrukturą **Proxmox VE** z tunelami Cloudflare Zero Trust
@@ -35,15 +34,16 @@ Pracuję samodzielnie oraz z klientami, przekształcając złożone wymagania w 
 
 ## Kilka faktów
 
-| | |
-|---|---|
-| **Ulubiony setup** | Linux + nginx + Cloudflare - stabilny, bezpieczny, pod kontrolą |
-| **Podejście** | Najpierw rozumiem problem - potem piszę rozwiązanie |
-| **Poza kodem** | Śledzę scenę Twitch, interesuję się branżą gamingową |
+![Ulubiony setup: Linux + nginx + Cloudflare - stabilny, bezpieczny, pod kontrolą. Podejście: najpierw rozumiem problem - potem piszę rozwiązanie. Poza kodem: śledzę scenę Twitch, interesuję się branżą gamingową.](assets/terminal.svg)
 
 ---
 
 ## Tech Stack
+
+![Przewijane logo technologii](assets/stack.svg)
+
+<details>
+<summary><b>Pełna lista technologii</b></summary>
 
 **Languages**
 
@@ -113,17 +113,20 @@ Pracuję samodzielnie oraz z klientami, przekształcając złożone wymagania w 
 ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
 
+</details>
+
 ---
 
 ## GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=Azuures&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://nirzak-streak-stats.vercel.app/?user=Azuures&theme=dark&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Azuures&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![Statystyki GitHub](https://github-readme-stats.vercel.app/api?username=Azuures&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![Seria kontrybucji](https://streak-stats.demolab.com/?user=Azuures&theme=dark&hide_border=false)
 
 ---
 
 ## Współpraca
+
+[![Masz projekt? Napisz: kontakt@fexcode.pl](assets/port.svg)](mailto:kontakt@fexcode.pl)
 
 Dostępny na projekty freelancerskie - aplikacje webowe i mobilne, integracje systemowe, infrastruktura IT. Napisz, chętnie porozmawiam o szczegółach.
 
@@ -132,4 +135,4 @@ Dostępny na projekty freelancerskie - aplikacje webowe i mobilne, integracje sy
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=Azuures&icon=0&color=0)](https://visitcount.itsvg.in)
+![Wyświetlenia profilu](https://komarev.com/ghpvc/?username=Azuures&style=for-the-badge&color=1e4a8f&label=wizyty)

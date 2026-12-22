@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-label="Kilka faktów">
+<style>
+text{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#fff}.m{font-family:ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace}.c{text-anchor:middle}
+.led{animation:led 2.4s infinite}@keyframes led{0%,60%{opacity:1}70%,90%{opacity:.2}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+#o0{animation:o0 18s infinite}@keyframes o0{0%,1%{opacity:0}1.1%,96%{opacity:1}96.1%,100%{opacity:0}}
+#y1{transform:translateX(370.4px);animation:y1 18s infinite}@keyframes y1{0%,2%{transform:none;animation-timing-function:steps(22)}11%,96%{transform:translateX(370.4px)}96.1%,100%{transform:none}}
+#o1{animation:o1 18s infinite}@keyframes o1{0%,13%{opacity:0}13.1%,96%{opacity:1}96.1%,100%{opacity:0}}
+#o2{animation:o2 18s infinite}@keyframes o2{0%,16%{opacity:0}16.1%,96%{opacity:1}96.1%,100%{opacity:0}}
+#o3{animation:o3 18s infinite}@keyframes o3{0%,26%{opacity:0}26.1%,96%{opacity:1}96.1%,100%{opacity:0}}
+#y4{transform:translateX(289.4px);animation:y4 18s infinite}@keyframes y4{0%,27%{transform:none;animation-timing-function:steps(17)}36%,96%{transform:translateX(289.4px)}96.1%,100%{transform:none}}
+#o4{animation:o4 18s infinite}@keyframes o4{0%,38%{opacity:0}38.1%,96%{opacity:1}96.1%,100%{opacity:0}}
+#o5{animation:o5 18s infinite}@keyframes o5{0%,48%{opacity:0}48.1%,96%{opacity:1}96.1%,100%{opacity:0}}
+#y6{transform:translateX(305.6px);animation:y6 18s infinite}@keyframes y6{0%,49%{transform:none;animation-timing-function:steps(18)}58%,96%{transform:translateX(305.6px)}96.1%,100%{transform:none}}
+#o6{animation:o6 18s infinite}@keyframes o6{0%,60%{opacity:0}60.1%,96%{opacity:1}96.1%,100%{opacity:0}}
+#o7{animation:o7 18s infinite}@keyframes o7{0%,63%{opacity:0}63.1%,96%{opacity:1}96.1%,100%{opacity:0}}.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="r"><rect width="1000" height="470" rx="16"/></clipPath>
+<g clip-path="url(#r)">
+<rect x="0" y="0" width="1000" height="470" fill="#0f2244" /><rect x="0" y="0" width="1000" height="52" fill="#2c5ca8" /><circle cx="34" cy="26" r="8" fill="#ff9b7a"/><circle cx="62" cy="26" r="8" fill="#dce8fb"/><circle cx="90" cy="26" r="8" fill="#9ff0c8"/><text x="500" y="34" class="m c" style="font-size:22px">fex@szczecin: ~</text><g class="pr" id="o0"><text class="m" x="36" y="100" style="font-size:27px;fill:#ff9b7a">$</text></g><clipPath id="qy1"><rect x="66" y="73" width="370.4" height="37.8"/></clipPath><g clip-path="url(#qy1)"><text class="m" xml:space="preserve" x="68" y="100" textLength="356.4" style="font-size:27px;fill:#fff">cat ulubiony-setup.txt</text><rect id="y1" x="66" y="73" width="370.4" height="37.8" fill="#0f2244"/></g><text id="o1" class="m" x="68" y="138" textLength="421.2" style="font-size:27px;fill:#9ff0c8">Linux + nginx + Cloudflare</text><text id="o2" class="m" x="68" y="176" textLength="550.8" style="font-size:27px;fill:#9ff0c8">stabilny, bezpieczny, pod kontrolą</text><g class="pr" id="o3"><text class="m" x="36" y="228" style="font-size:27px;fill:#ff9b7a">$</text></g><clipPath id="qy4"><rect x="66" y="201" width="289.4" height="37.8"/></clipPath><g clip-path="url(#qy4)"><text class="m" xml:space="preserve" x="68" y="228" textLength="275.4" style="font-size:27px;fill:#fff">cat podejscie.txt</text><rect id="y4" x="66" y="201" width="289.4" height="37.8" fill="#0f2244"/></g><text id="o4" class="m" x="68" y="266" textLength="826.2" style="font-size:27px;fill:#9ff0c8">Najpierw rozumiem problem - potem piszę rozwiązanie</text><g class="pr" id="o5"><text class="m" x="36" y="318" style="font-size:27px;fill:#ff9b7a">$</text></g><clipPath id="qy6"><rect x="66" y="291" width="305.6" height="37.8"/></clipPath><g clip-path="url(#qy6)"><text class="m" xml:space="preserve" x="68" y="318" textLength="291.6" style="font-size:27px;fill:#fff">cat poza-kodem.txt</text><rect id="y6" x="66" y="291" width="305.6" height="37.8" fill="#0f2244"/></g><text id="o6" class="m" x="68" y="356" textLength="324" style="font-size:27px;fill:#9ff0c8">Śledzę scenę Twitch,</text><text id="o7" class="m" x="68" y="394" textLength="502.2" style="font-size:27px;fill:#9ff0c8">interesuję się branżą gamingową</text><text class="m" x="36" y="446" style="font-size:27px;fill:#ff9b7a">$</text><rect class="cur" x="68" y="422" width="15" height="31" fill="#9ff0c8"/>
+</g>
+</svg>
