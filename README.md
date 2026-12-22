@@ -1,44 +1,36 @@
-![FexCode - Software Development, Server & Infrastructure, ERP Systems, Linux, Freelancing](assets/header.svg)
+![FexCode. Serwery Linux i Windows, aplikacje desktopowe, automatyka i hardware, consulting IT. Serwery żyją, autor na kawie.](assets/header.svg)
 
-**IT Professional · Developer · Freelancer · Szczecin, Poland**
-
----
+**Od 5 lat w IT.** Stawiam serwery, piszę aplikacje, uczę sprzęt posłuszeństwa i mówię firmom, na co szkoda im pieniędzy.
 
 > *"Wolę zrozumieć cały system niż znać tylko swój fragment."*
 
----
+![Strona podręcznika fex(1): rozwiązuje problemy IT, w produkcji od 5 lat. Najpierw rozumie problem, potem pisze rozwiązanie. Znane błędy: ciągle się uczy, nie naprawiać, to funkcja.](assets/man.svg)
 
-## O mnie
+## Co potrafię
 
-Specjalista IT i developer z doświadczeniem obejmującym pełne spektrum branży - tworzenie oprogramowania, administrację serwerami, wdrożenia systemowe i wsparcie klientów. Swobodnie poruszam się między pisaniem kodu a zarządzaniem infrastrukturą, która go uruchamia.
+![Serwery Linux i Windows. Stawiam, zabezpieczam i pilnuję, żeby nikt nie musiał o nich myśleć.](assets/serwery.svg)
 
-Pracuję samodzielnie oraz z klientami, przekształcając złożone wymagania w działające, utrzymywalne rozwiązania. Wolę wchodzić głęboko w problem niż zatrzymywać się na pierwszym podejściu które kompiluje się bez błędów.
+**Serwery.** Instalacja, konfiguracja, zabezpieczenia, kopie zapasowe i migracje. Najlepszy administrator to ten, o którego istnieniu firma przypomina sobie dopiero przy fakturze.
 
----
+![Aplikacje na Windows, macOS i Linux. Ten sam przycisk, ten sam efekt.](assets/aplikacje.svg)
 
-## W liczbach
+**Aplikacje.** Programy na Windows, macOS i Linux, szyte pod konkretną robotę. Bez dwunastu zakładek, z których używa się jednej.
 
-![5+ lat w IT, 30+ technologii, full-stack, 24/7 infra](assets/stats.svg)
+![Automatyzacje i hardware: Raspberry Pi, czujniki, przekaźniki. Jeśli ma styki, da się to zautomatyzować.](assets/hardware.svg)
 
----
+**Automatyzacje i hardware.** Oprogramowanie, które wychodzi poza ekran: Raspberry Pi, czujniki, sterowanie urządzeniami. Jeśli ktoś w firmie codziennie robi to samo ręcznie, to jest kandydat. Czynność, nie ten ktoś.
 
-## Aktualnie
+![Consulting: z raportów, starych systemów i procedur robi się prosta decyzja: zostaw, wdróż albo wyrzuć.](assets/consulting.svg)
 
-![Fitnik, Proxmox VE i projekty freelancerskie](assets/aktualnie.svg)
+**Consulting.** Podpowiadam, czego użyć w firmie, co ze sobą połączyć i co przestać opłacać. „Nie potrzebujecie tego” to też pełnoprawna porada, i zwykle najtańsza.
 
-- Rozwijam aplikację mobilną **Fitnik** - React Native, Expo, Supabase
-- Zarządzam infrastrukturą **Proxmox VE** z tunelami Cloudflare Zero Trust
-- Otwarty na projekty freelancerskie - web, mobile, integracje systemowe
+## Działa. Latami.
 
----
+![Dziennik nuda.log: rok 1 działa, rok 2 działa, rok 3 działa, kurz też, rok 4 działa, nikt nie dzwoni, rok 5 działa, gdzie on w ogóle stoi?](assets/nuda.svg)
 
-## Kilka faktów
+Tworzę rozwiązania, które mają działać bez serwisowania przez lata. Zero fajerwerków w logach, zero telefonów w niedzielę. Nuda w IT to luksus i chętnie ją dostarczam.
 
-![Ulubiony setup: Linux + nginx + Cloudflare - stabilny, bezpieczny, pod kontrolą. Podejście: najpierw rozumiem problem - potem piszę rozwiązanie. Poza kodem: śledzę scenę Twitch, interesuję się branżą gamingową.](assets/terminal.svg)
-
----
-
-## Tech Stack
+## Czym to robię
 
 ![Przewijane logo technologii](assets/stack.svg)
 
@@ -115,24 +107,20 @@ Pracuję samodzielnie oraz z klientami, przekształcając złożone wymagania w 
 
 </details>
 
----
+Lista rośnie, bo ciągle się uczę. Dokumentację czytam przed awarią, co podobno jest rzadkie.
 
 ## GitHub Stats
 
 ![Statystyki GitHub](https://github-readme-stats.vercel.app/api?username=Azuures&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 ![Seria kontrybucji](https://streak-stats.demolab.com/?user=Azuures&theme=dark&hide_border=false)
 
----
+## Kontakt
 
-## Współpraca
+[![Masz problem? Podłącz się: kontakt@fexcode.pl](assets/kontakt.svg)](mailto:kontakt@fexcode.pl)
 
-[![Masz projekt? Napisz: kontakt@fexcode.pl](assets/port.svg)](mailto:kontakt@fexcode.pl)
-
-Dostępny na projekty freelancerskie - aplikacje webowe i mobilne, integracje systemowe, infrastruktura IT. Napisz, chętnie porozmawiam o szczegółach.
+Napisz, co nie działa, co działa za wolno albo co ktoś wciąż przepisuje ręcznie. Szczecin i zdalnie.
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kontakt@fexcode.pl)
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/2NhVyRp8EG)
-
----
 
 ![Wyświetlenia profilu](https://komarev.com/ghpvc/?username=Azuures&style=for-the-badge&color=1e4a8f&label=wizyty)
